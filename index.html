@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>个人作品集 | 绘画与影像</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- 顶部导航 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">YOUR NAME</a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#works">作品</a>
+        <a href="#about">关于</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 极简留白首屏 -->
+    <section class="hero container">
+      <p class="hero-kicker">ILLUSTRATION &amp; VIDEO ARCHIVE</p>
+      <h1 class="hero-title">
+        克制的光影，<br />留给画面的呼吸感。
+      </h1>
+      <p class="hero-subtitle">
+        独立创作者 / 绘画与动态影像作品归档（2024 — 2026）
+      </p>
+    </section>
+
+    <!-- 作品筛选与画廊 -->
+    <section id="works" class="gallery-section container">
+      <div class="filter-bar" role="tablist" aria-label="作品分类筛选">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="filter-btn" data-filter="painting" role="tab" aria-selected="false">绘画</button>
+        <button class="filter-btn" data-filter="video" role="tab" aria-selected="false">视频</button>
+      </div>
+
+      <div id="gallery-grid" class="gallery-grid" aria-live="polite">
+        <!-- 由 script.js 自动读取 works.json 渲染 -->
+      </div>
+    </section>
+
+    <!-- 关于与联系 -->
+    <section id="about" class="about-section container">
+      <div class="about-grid">
+        <div class="about-label">关于 / 联系</div>
+        <div class="about-content">
+          <p>
+            这里可以写两三句简洁的个人介绍，例如你的创作方向、常用工具或偏好的视觉语言。保持简短，让注意力停留在作品本身。
+          </p>
+          <div class="contact-links">
+            <a href="mailto:hello@example.com">hello@example.com</a>
+            <a href="https://space.bilibili.com/" target="_blank" rel="noopener noreferrer">Bilibili</a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <span>&copy; <span id="year"></span> YOUR NAME. All rights reserved.</span>
+  </footer>
+
+  <!-- 全屏灯箱弹窗 -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <button id="lightbox-close" class="lightbox-close" aria-label="关闭预览">&times;</button>
+    <div class="lightbox-content">
+      <div id="lightbox-media" class="lightbox-media"></div>
+      <div class="lightbox-meta">
+        <div class="lightbox-meta-top">
+          <h2 id="lightbox-title"></h2>
+          <span id="lightbox-year"></span>
+        </div>
+        <p id="lightbox-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

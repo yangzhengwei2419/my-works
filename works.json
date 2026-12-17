@@ -1,0 +1,42 @@
+[
+  {
+    "id": "p-01",
+    "type": "painting",
+    "title": "静谧边界",
+    "year": "2026",
+    "category": "数字绘画",
+    "thumb": "./assets/paintings/work01.webp",
+    "src": "./assets/paintings/work01.webp",
+    "desc": "Photoshop / 2026 年夏季个人系列练习，探索低饱和度光影与大面积留白。"
+  },
+  {
+    "id": "v-01",
+    "type": "video",
+    "title": "光影流动实验 01",
+    "year": "2026",
+    "category": "动态影像",
+    "thumb": "./assets/covers/video01-cover.webp",
+    "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1xx411c7mD&high_quality=1&danmaku=0",
+    "desc": "点击播放 B站嵌入成片。如需播放本地短视频，也可替换为 videoSrc 字段。"
+  },
+  {
+    "id": "p-02",
+    "type": "painting",
+    "title": "雾中建筑",
+    "year": "2025",
+    "category": "概念设计",
+    "thumb": "./assets/paintings/work02.webp",
+    "src": "./assets/paintings/work02.webp",
+    "desc": "场景气氛图，尝试用极简几何切割画面。"
+  },
+  {
+    "id": "v-02",
+    "type": "video",
+    "title": "绘画过程缩时记录",
+    "year": "2025",
+    "category": "短片循环",
+    "thumb": "./assets/covers/video02-cover.webp",
+    "videoSrc": "./assets/previews/loop01.mp4",
+    "desc": "支持直接播放压缩后的本地 MP4 文件（建议控制在 5MB 以内）。"
+  }
+]
